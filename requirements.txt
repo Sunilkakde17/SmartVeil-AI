@@ -1,0 +1,7 @@
+pyside6>=6.5
+opencv-python>=4.8
+numpy>=1.24
+ultralytics>=8.0
+torch>=2.0
+torchvision>=0.15
+pyyaml>=6

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+yolov8n.pt
+*.log
+*.mp4
+.DS_Store
+# local camera configuration (may contain IPs / passwords)
+config.ini
